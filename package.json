@@ -1,0 +1,12 @@
+{
+  "name": "my-video-generator",
+  "version": "1.0.0",
+  "description": "A video generation tool using Cloudinary.",
+  "main": "api/generate.js",
+  "scripts": {
+    "start": "node api/generate.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.2.0"
+  }
+}
